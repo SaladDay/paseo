@@ -23,8 +23,8 @@ import {
 } from "../support/helpers/settings";
 
 const ACP_PROVIDER = {
-  id: "minimax-code",
-  name: "MiniMax Code",
+  id: "mistral-vibe",
+  name: "Mistral Vibe",
 };
 
 interface ProviderCatalogDaemonClient {
@@ -44,7 +44,7 @@ interface ProviderCatalogDaemonClient {
 }
 
 test.describe("ACP provider catalog", () => {
-  test("adds MiniMax Code from settings", async ({ page }) => {
+  test("adds Mistral Vibe from settings", async ({ page }) => {
     const client = await connectDaemonClient<ProviderCatalogDaemonClient>({
       clientIdPrefix: "provider-catalog-e2e",
     });

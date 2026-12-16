@@ -15,6 +15,7 @@ export const builtinPlugins = [
   "hermes-provider",
   "hoplite-provider",
   "kimi-usage-source",
+  "minimax-code-provider",
   "minimax-usage-source",
   "muse-provider",
   "omp-usage-source",

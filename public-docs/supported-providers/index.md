@@ -20,6 +20,7 @@ Paseo ships an integration for each of these agents. Most appear in Paseo automa
 - [fx](/docs/supported-providers/fx), Vercel Labs' coding agent (add from Settings).
 - [GitHub Copilot](/docs/supported-providers/github-copilot), GitHub's AI pair programmer.
 - [Hoplite](/docs/supported-providers/hoplite), cloud coding agent (add from Settings).
+- [MiniMax Code](/docs/supported-providers/minimax-code), MiniMax's terminal coding agent.
 - [Muse Code](/docs/supported-providers/muse-code), Meta's terminal coding agent.
 - [Oh My Pi](/docs/supported-providers/omp), multi-provider coding agent (off by default).
 - [OpenCode](/docs/supported-providers/opencode), open-source coding assistant.
@@ -63,7 +64,6 @@ Entries that launch through `npx` or `uvx` need only that tool on your daemon ho
 - [Kilo Code](https://kilo.ai/docs/code-with-ai/platforms/cli), open-source coding agent.
 - [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code), Moonshot AI's coding assistant.
 - [Kiro CLI](https://kiro.dev/docs/cli/acp/), Amazon's coding agent.
-- [MiniMax Code](https://agent.minimax.io), MiniMax's terminal coding agent.
 - [Minion Code](https://github.com/femto/minion-code), Minion-framework coding agent.
 - [Mistral Vibe](https://github.com/mistralai/mistral-vibe), Mistral's open-source CLI assistant.
 - [Nova](https://www.compassap.ai/portfolio/nova.html), Compass AI's software engineer.

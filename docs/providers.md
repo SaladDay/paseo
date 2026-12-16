@@ -17,10 +17,11 @@ executable resolution and applies `agents.providers.<provider-id>.command` and `
 connecting. Register the provider's icon with the plugin rather than adding it to the app's
 provider icon map. You do not need a core manifest entry or provider factory.
 
-| Provider    | Transport                                  | Setup and limitations                                            |
-| ----------- | ------------------------------------------ | ---------------------------------------------------------------- |
-| Antigravity | ACP over the installed `agy acp` CLI       | [Antigravity](../public-docs/supported-providers/antigravity.md) |
-| Muse Code   | MSP over one `muse serve` host per session | [Muse Code](../public-docs/supported-providers/muse-code.md)     |
+| Provider     | Transport                                  | Setup and limitations                                              |
+| ------------ | ------------------------------------------ | ------------------------------------------------------------------ |
+| Antigravity  | ACP over the installed `agy acp` CLI       | [Antigravity](../public-docs/supported-providers/antigravity.md)   |
+| MiniMax Code | ACP over the installed `mcode acp` CLI     | [MiniMax Code](../public-docs/supported-providers/minimax-code.md) |
+| Muse Code    | MSP over one `muse serve` host per session | [Muse Code](../public-docs/supported-providers/muse-code.md)       |
 
 ## Provider-native session options
 

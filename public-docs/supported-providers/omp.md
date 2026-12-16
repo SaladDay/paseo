@@ -2,7 +2,7 @@
 title: Oh My Pi
 description: Install and turn on Oh My Pi for Paseo.
 nav: Oh My Pi
-order: 30
+order: 31
 category: Providers
 ---
 

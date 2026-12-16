@@ -288,6 +288,7 @@ const CATALOG_DATA = [
     installLink: "https://github.com/MoonshotAI/kimi-code",
     command: ["kimi", "acp"],
   },
+  // Hosts that bundle the minimax-code provider list it already, so Add provider hides this entry.
   {
     id: "minimax-code",
     title: "MiniMax Code",

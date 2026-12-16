@@ -2,7 +2,7 @@
 title: Muse Code
 description: Run Meta's Muse Code in Paseo with your installed muse CLI.
 nav: Muse Code
-order: 29
+order: 30
 category: Providers
 ---
 

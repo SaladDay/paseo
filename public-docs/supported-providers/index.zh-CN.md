@@ -18,6 +18,7 @@ Paseo 为以下每个 Agent 都提供了集成。大多数 Agent 在你安装并
 - [fx](/docs/supported-providers/fx)：Vercel Labs 的编程 Agent（从设置中添加）。
 - [GitHub Copilot](/docs/supported-providers/github-copilot)：GitHub 的 AI 结对编程助手。
 - [Hoplite](/docs/supported-providers/hoplite)：云端编程 Agent（从设置中添加）。
+- [MiniMax Code](/docs/supported-providers/minimax-code)：MiniMax 的终端编程 Agent。
 - [Muse Code](/docs/supported-providers/muse-code)：Meta 的终端编程 Agent。
 - [Oh My Pi](/docs/supported-providers/omp)：支持多家 Provider 的编程 Agent（默认关闭）。
 - [OpenCode](/docs/supported-providers/opencode)：开源编程助手。
@@ -61,7 +62,6 @@ Paseo 可以运行任何使用 [Agent Client Protocol](https://agentclientprotoc
 - [Kilo Code](https://kilo.ai/docs/code-with-ai/platforms/cli)：开源编程 Agent。
 - [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code)：月之暗面的编程助手。
 - [Kiro CLI](https://kiro.dev/docs/cli/acp/)：Amazon 的编程 Agent。
-- [MiniMax Code](https://agent.minimax.io)：MiniMax 的终端编程 Agent。
 - [Minion Code](https://github.com/femto/minion-code)：基于 Minion 框架的编程 Agent。
 - [Mistral Vibe](https://github.com/mistralai/mistral-vibe)：Mistral 的开源 CLI 助手。
 - [Nova](https://www.compassap.ai/portfolio/nova.html)：Compass AI 的软件工程师。

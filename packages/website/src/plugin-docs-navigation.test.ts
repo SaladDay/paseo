@@ -145,6 +145,7 @@ describe("provider documentation", () => {
               { href: "/docs/supported-providers/fx" },
               { href: "/docs/supported-providers/github-copilot" },
               { href: "/docs/supported-providers/hoplite" },
+              { href: "/docs/supported-providers/minimax-code" },
               { href: "/docs/supported-providers/muse-code" },
               { href: "/docs/supported-providers/omp" },
               { href: "/docs/supported-providers/opencode" },
